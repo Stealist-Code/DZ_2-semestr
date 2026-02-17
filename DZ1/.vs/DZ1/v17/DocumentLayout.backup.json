@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Files\\C#\\2_Semestr\\DZ1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\classes\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\classes\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\classes\\authors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\classes\\authors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\classes\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\classes\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\classes\\genres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\classes\\genres.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\editbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\editbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\editbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\editbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\searchform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|d:\\files\\c#\\2_semestr\\dz1\\bookstore\\searchform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\searchform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\addbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\addbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\addbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\addbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\deletebookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\deletebookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|d:\\files\\c#\\2_semestr\\dz1\\bookstore\\deletebookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\deletebookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|D:\\Files\\C#\\2_Semestr\\DZ1\\bookstore\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9081F12E-5817-401F-914B-58D7A2E7D16E}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchForm.Designer.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\SearchForm.Designer.cs",
+              "RelativeDocumentMoniker": "BookStore\\SearchForm.Designer.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\SearchForm.Designer.cs",
+              "RelativeToolTip": "BookStore\\SearchForm.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAIAwwFYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T11:09:49.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteBookForm.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\DeleteBookForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\DeleteBookForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\DeleteBookForm.cs",
+              "RelativeToolTip": "BookStore\\DeleteBookForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:33:59.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeleteBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\DeleteBookForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\DeleteBookForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\DeleteBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BookStore\\DeleteBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:33:31.999Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\MainForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\MainForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\MainForm.cs",
+              "RelativeToolTip": "BookStore\\MainForm.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAswF4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:31:23.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\MainForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\MainForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BookStore\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:10:26.596Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "BookStore\\MainForm.Designer.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\MainForm.Designer.cs",
+              "RelativeToolTip": "BookStore\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwPYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T07:22:57.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddBookForm.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\AddBookForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\AddBookForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\AddBookForm.cs",
+              "RelativeToolTip": "BookStore\\AddBookForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:34:34.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\AddBookForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\AddBookForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\AddBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BookStore\\AddBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:33:16.395Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\SearchForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\SearchForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\SearchForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BookStore\\SearchForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:11:32.931Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SearchForm.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\SearchForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\SearchForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\SearchForm.cs",
+              "RelativeToolTip": "BookStore\\SearchForm.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAswH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T18:16:19.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditBookForm.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\EditBookForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\EditBookForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\EditBookForm.cs",
+              "RelativeToolTip": "BookStore\\EditBookForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:40:47.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\EditBookForm.cs",
+              "RelativeDocumentMoniker": "BookStore\\EditBookForm.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\EditBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BookStore\\EditBookForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:40:29.995Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Genres.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Genres.cs",
+              "RelativeDocumentMoniker": "BookStore\\Classes\\Genres.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Genres.cs",
+              "RelativeToolTip": "BookStore\\Classes\\Genres.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:54:09.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Library.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Library.cs",
+              "RelativeDocumentMoniker": "BookStore\\Classes\\Library.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Library.cs",
+              "RelativeToolTip": "BookStore\\Classes\\Library.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwOgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:54:49.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Authors.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Authors.cs",
+              "RelativeDocumentMoniker": "BookStore\\Classes\\Authors.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Authors.cs",
+              "RelativeToolTip": "BookStore\\Classes\\Authors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:53:12.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Books.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Books.cs",
+              "RelativeDocumentMoniker": "BookStore\\Classes\\Books.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Classes\\Books.cs",
+              "RelativeToolTip": "BookStore\\Classes\\Books.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:44:36.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Program.cs",
+              "RelativeDocumentMoniker": "BookStore\\Program.cs",
+              "ToolTip": "D:\\Files\\C#\\2_Semestr\\DZ1\\BookStore\\Program.cs",
+              "RelativeToolTip": "BookStore\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:34:59.801Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
